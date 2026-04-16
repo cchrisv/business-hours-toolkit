@@ -1,0 +1,10 @@
+.sfdx/
+.sf/
+.localdevserver/
+.idea/
+.vscode/
+*.sublime-*
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
